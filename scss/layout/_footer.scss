@@ -1,0 +1,197 @@
+@use "../utils/variables" as v;
+@use "../utils/mixins" as m;
+
+// =====================================
+// FOOTER - MOBILE
+// =====================================
+
+.footer {
+  width: 100%;
+  background-color: v.$color-dark-gray;
+
+  &__inner {
+    width: 343px;
+    margin: 0 auto;
+
+    padding-top: 39px;
+    padding-bottom: 60px;
+
+    border-top: 1px solid v.$color-white;
+
+    @include m.flex(column, flex-start, center, 20px);
+  }
+
+  // -----------------------------------
+  // LOGO
+  // -----------------------------------
+
+  &__logo {
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: v.$font-bold;
+    letter-spacing: -0.33px;
+
+    color: v.$color-white;
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: v.$color-green;
+    }
+
+    &:focus-visible {
+      outline: 2px solid v.$color-green;
+      outline-offset: 4px;
+    }
+  }
+
+  // -----------------------------------
+  // SOCIAL
+  // -----------------------------------
+
+  &__social {
+    @include m.flex(row, center, center, 25px);
+
+    a {
+      display: block;
+
+      transition: opacity 0.2s ease, transform 0.2s ease;
+
+      &:hover {
+        opacity: 0.7;
+        transform: translateY(-2px);
+      }
+
+      &:focus-visible {
+        outline: 2px solid v.$color-green;
+        outline-offset: 4px;
+      }
+    }
+  }
+}
+
+// =====================================
+// FOOTER - TABLET
+// =====================================
+
+@include m.tablet {
+  .footer {
+    width: 100%;
+
+    &__inner {
+      width: 708px;
+      height: 103px;
+      margin: 0 auto;
+
+      padding-top: 30px;
+      padding-bottom: 40px;
+
+      border-top: 1px solid v.$color-white;
+
+      @include m.flex(row, space-between, flex-start, 0);
+    }
+
+    // -----------------------------------
+    // LOGO
+    // -----------------------------------
+
+    &__logo {
+      width: 172px;
+      height: 32px;
+
+      font-size: 32px;
+      line-height: 32px;
+      font-weight: v.$font-bold;
+      letter-spacing: -0.44px;
+    }
+
+    // -----------------------------------
+    // SOCIAL
+    // -----------------------------------
+
+    &__social {
+      width: 192.49px;
+      height: 25px;
+      margin-top: 4px;
+
+      @include m.flex(row, space-between, center, 0);
+    }
+  }
+}
+
+// =====================================
+// FOOTER - DESKTOP
+// =====================================
+
+@include m.desktop {
+  .footer {
+    width: 100%;
+    height: 172px;
+
+    // -----------------------------------
+    // INNER
+    // Figma:
+    // line x165 / y3700 / 1110 × 1
+    // -----------------------------------
+
+    &__inner {
+      position: relative;
+
+      width: 1110px;
+      height: 172px;
+      margin: 0 auto;
+
+      padding: 0;
+
+      border-top: 1px solid v.$color-white;
+
+      display: block;
+    }
+
+    // -----------------------------------
+    // LOGO
+    //
+    // Figma:
+    // global x165 / y3748
+    // relative to footer: top 48px
+    // -----------------------------------
+
+    &__logo {
+      position: absolute;
+      top: 47px;
+      left: 0;
+
+      width: 172px;
+      height: 32px;
+
+      font-size: 32px;
+      line-height: 32px;
+      font-weight: v.$font-bold;
+      letter-spacing: -0.44px;
+    }
+
+    // -----------------------------------
+    // SOCIAL
+    //
+    // Figma container:
+    // relative to content:
+    // left 918 / top 4
+    //
+    // global:
+    // x1083 / y3752
+    // -----------------------------------
+
+    &__social {
+      position: absolute;
+      top: 51px;
+      left: 918px;
+
+      width: 192.49237060546875px;
+      height: 25px;
+      margin: 0;
+
+      @include m.flex(row, space-between, center, 0);
+    }
+  }
+}

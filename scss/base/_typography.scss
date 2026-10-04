@@ -1,0 +1,22 @@
+@use "../utils/variables" as v;
+
+// ==============================
+// SPACE GROTESK
+// Local font files
+// ==============================
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/SpaceGrotesk-Medium.ttf") format("truetype");
+  font-weight: v.$font-medium;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/SpaceGrotesk-Bold.ttf") format("truetype");
+  font-weight: v.$font-bold;
+  font-style: normal;
+  font-display: swap;
+}

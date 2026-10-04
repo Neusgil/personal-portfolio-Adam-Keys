@@ -1,0 +1,535 @@
+@use "../utils/variables" as v;
+@use "../utils/mixins" as m;
+
+// =====================================
+// CONTACT - MOBILE
+// =====================================
+
+.contact {
+  position: relative;
+  width: 100%;
+  margin-top: 80px;
+
+  background-color: v.$color-dark-gray;
+  overflow: hidden;
+
+  // -----------------------------------
+  // INNER
+  // -----------------------------------
+
+  &__inner {
+    position: relative;
+
+    width: 343px;
+    min-height: 0;
+    margin: 0 auto;
+
+    padding-top: 60px;
+    padding-bottom: 101px;
+  }
+
+  // -----------------------------------
+  // INTRO
+  // -----------------------------------
+
+  &__intro {
+    width: 343px;
+    text-align: center;
+  }
+
+  // -----------------------------------
+  // TITLE
+  // -----------------------------------
+
+  &__title {
+    width: 343px;
+    margin: 0;
+
+    font-family: v.$font-primary;
+    font-size: 40px;
+    font-weight: v.$font-bold;
+    line-height: 40px;
+    letter-spacing: -1.14px;
+
+    color: v.$color-white;
+    text-align: center;
+  }
+
+  // -----------------------------------
+  // DESCRIPTION
+  // -----------------------------------
+
+  &__description {
+    width: 343px;
+    margin: 20px 0 0;
+
+    font-family: v.$font-primary;
+    font-size: 16px;
+    font-weight: v.$font-medium;
+    line-height: 26px;
+
+    color: v.$color-light-gray;
+    text-align: center;
+  }
+
+  // -----------------------------------
+  // FORM
+  // -----------------------------------
+
+  &__form {
+    position: relative;
+
+    width: 343px;
+    margin-top: 50px;
+
+    z-index: 2;
+  }
+
+  // -----------------------------------
+  // FIELDS
+  // -----------------------------------
+
+  &__field {
+    position: relative;
+
+    width: 343px;
+    height: 43px;
+
+    border-bottom: 1px solid v.$color-white;
+
+    & + & {
+      margin-top: 25px;
+    }
+
+    &--message {
+      height: 107px;
+    }
+  }
+
+  // -----------------------------------
+  // INPUT / TEXTAREA
+  // -----------------------------------
+
+  &__input,
+  &__textarea {
+    display: block;
+
+    width: 100%;
+    padding: 0 24px;
+
+    border: 0;
+    outline: 0;
+    background: transparent;
+
+    font-family: v.$font-primary;
+    font-size: 16px;
+    font-weight: v.$font-medium;
+    line-height: 26px;
+
+    color: v.$color-white;
+
+    &::placeholder {
+      color: v.$color-white;
+      opacity: 0.5;
+    }
+  }
+
+  &__input {
+    height: 42px;
+  }
+
+  // -----------------------------------
+  // TEXTAREA
+  // -----------------------------------
+
+  &__textarea {
+    height: 106px;
+    resize: none;
+  }
+
+  // -----------------------------------
+  // SEND MESSAGE
+  // -----------------------------------
+
+  &__submit {
+    position: relative;
+    display: block;
+
+    margin: 32px 0 0 auto;
+    padding: 0 0 12px;
+
+    border: 0;
+    background: transparent;
+
+    font-family: v.$font-primary;
+    font-size: 16px;
+    font-weight: v.$font-bold;
+    line-height: 26px;
+    letter-spacing: 2.29px;
+
+    color: v.$color-white;
+    cursor: pointer;
+
+    transition: color 0.2s ease;
+
+    &::after {
+      content: "";
+
+      position: absolute;
+      bottom: 0;
+      left: 0;
+
+      width: 100%;
+      height: 2px;
+
+      background-color: v.$color-green;
+    }
+
+    &:hover {
+      color: v.$color-green;
+    }
+
+    &:focus-visible {
+      outline: 2px solid v.$color-green;
+      outline-offset: 4px;
+    }
+  }
+
+  // -----------------------------------
+  // ELLIPSES DECORATION
+  // -----------------------------------
+
+  &__elipses {
+    @include m.ellipses(187px);
+
+    top: 424px;
+    left: 0;
+    z-index: 1;
+  }
+
+  // -----------------------------------
+  // ERROR
+  // -----------------------------------
+
+  &__error {
+    position: absolute;
+    top: 47px;
+    right: 0;
+
+    display: none;
+
+    font-family: v.$font-primary;
+    font-size: 12px;
+    font-weight: v.$font-medium;
+    line-height: 16px;
+
+    color: #ff6f5b;
+  }
+
+  &__field--error {
+    border-bottom-color: #ff6f5b;
+
+    .contact__error {
+      display: block;
+    }
+  }
+}
+
+// =====================================
+// CONTACT - TABLET
+// =====================================
+
+@include m.tablet {
+  .contact {
+    width: 100%;
+    margin-top: 100px;
+
+    // -----------------------------------
+    // INNER
+    // -----------------------------------
+
+    &__inner {
+      width: 445px;
+      margin: 0 auto;
+
+      padding-top: 60px;
+      padding-bottom: 92px;
+    }
+
+    // -----------------------------------
+    // INTRO
+    // -----------------------------------
+
+    &__intro {
+      width: 445px;
+      height: 176px;
+
+      text-align: center;
+    }
+
+    // -----------------------------------
+    // TITLE
+    // -----------------------------------
+
+    &__title {
+      width: 445px;
+
+      font-size: 72px;
+      line-height: 72px;
+      letter-spacing: -2.05px;
+
+      text-align: center;
+    }
+
+    // -----------------------------------
+    // DESCRIPTION
+    // -----------------------------------
+
+    &__description {
+      width: 445px;
+      margin-top: 20px;
+
+      font-size: 18px;
+      line-height: 28px;
+
+      text-align: center;
+    }
+
+    // -----------------------------------
+    // FORM
+    // -----------------------------------
+
+    &__form {
+      width: 445px;
+      margin-top: 48px;
+    }
+
+    // -----------------------------------
+    // FIELDS
+    // -----------------------------------
+
+    &__field {
+      width: 445px;
+
+      // Figma has 32px between fields
+      & + & {
+        margin-top: 32px;
+      }
+    }
+
+    // -----------------------------------
+    // INPUT / TEXTAREA
+    // -----------------------------------
+
+    &__input,
+    &__textarea {
+      letter-spacing: -0.22px;
+    }
+
+    // -----------------------------------
+    // ELLIPSES
+    // -----------------------------------
+
+    &__elipses {
+      @include m.ellipses(530px);
+
+      top: 547px;
+      left: -161.5px;
+
+      width: 162px;
+      height: 129px;
+
+      overflow: hidden;
+      z-index: 1;
+
+      img {
+        left: -368px;
+      }
+    }
+  }
+}
+
+// =====================================
+// CONTACT - DESKTOP
+// =====================================
+
+@include m.desktop {
+  .contact {
+    width: 100%;
+    height: 503px;
+
+    // Projects ends at 3058px
+    // Contact starts at 3197px
+    margin-top: 139px;
+
+    // -----------------------------------
+    // INNER
+    // -----------------------------------
+
+    &__inner {
+      position: relative;
+
+      width: 1110px;
+      height: 503px;
+      margin: 0 auto;
+
+      padding-top: 84px;
+      padding-bottom: 92px;
+    }
+
+    // -----------------------------------
+    // INTRO
+    // Figma: x165 / y3281 / 445 × 208
+    // -----------------------------------
+
+    &__intro {
+      position: absolute;
+      top: 84px;
+      left: 0;
+
+      width: 445px;
+      height: 208px;
+
+      text-align: left;
+    }
+
+    // -----------------------------------
+    // TITLE
+    // Figma: 330 × 88
+    // -----------------------------------
+
+    &__title {
+      width: 330px;
+      height: 88px;
+      margin: 0;
+
+      font-size: 88px;
+      line-height: 88px;
+      letter-spacing: -2.5px;
+
+      text-align: left;
+    }
+
+    // -----------------------------------
+    // DESCRIPTION
+    // Figma: relative top 124px
+    // -----------------------------------
+
+    &__description {
+      width: 445px;
+      height: 84px;
+
+      margin: 36px 0 0;
+
+      font-size: 18px;
+      line-height: 28px;
+      letter-spacing: 0;
+
+      text-align: left;
+    }
+
+    // -----------------------------------
+    // FORM
+    // Figma: x830 / y3281 / 445 × 327
+    // 830 - 165 = 665
+    // -----------------------------------
+
+    &__form {
+      position: absolute;
+      top: 84px;
+      left: 665px;
+
+      width: 445px;
+      height: 327px;
+
+      margin: 0;
+      z-index: 2;
+    }
+
+    // -----------------------------------
+    // FIELDS
+    // NAME:    y3281 / 43px
+    // EMAIL:   y3356 / 43px
+    // MESSAGE: y3431 / 107px
+    // -----------------------------------
+
+    &__field {
+      width: 445px;
+      height: 43px;
+
+      & + & {
+        margin-top: 32px;
+      }
+
+      &--message {
+        height: 107px;
+      }
+    }
+
+    // -----------------------------------
+    // INPUT / TEXTAREA
+    // -----------------------------------
+
+    &__input,
+    &__textarea {
+      padding: 0 24px;
+
+      font-size: 16px;
+      font-weight: v.$font-medium;
+      line-height: 26px;
+      letter-spacing: -0.22px;
+    }
+
+    &__input {
+      height: 42px;
+    }
+
+    &__textarea {
+      height: 106px;
+    }
+
+    // -----------------------------------
+    // SEND MESSAGE
+    // Figma: x1131 / y3570 / 144 × 38
+    // -----------------------------------
+
+    &__submit {
+      width: 144px;
+      height: 38px;
+
+      margin: 32px 0 0 auto;
+      padding: 0 0 12px;
+    }
+
+    // -----------------------------------
+    // ELLIPSES
+    //
+    // Figma global:
+    // x -205 / y3524 / 530 × 129
+    //
+    // INNER global x = 165
+    // -205 - 165 = -370
+    //
+    // 3524 - 3197 = 327
+    // -----------------------------------
+
+    &__elipses {
+      @include m.ellipses(530px);
+
+      top: 327px;
+      left: -370px;
+      right: auto;
+      bottom: auto;
+
+      width: 530px;
+      height: 129px;
+
+      overflow: visible;
+      z-index: 1;
+
+      img {
+        left: 0;
+      }
+    }
+  }
+}

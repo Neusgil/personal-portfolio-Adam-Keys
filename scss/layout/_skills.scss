@@ -1,0 +1,277 @@
+@use "../utils/variables" as v;
+@use "../utils/mixins" as m;
+
+// =====================================
+// SKILLS - MOBILE
+// =====================================
+
+.skills {
+  position: relative;
+  width: 343px;
+  margin: 80px auto 0;
+
+  border-top: 1px solid v.$color-white;
+  border-bottom: 1px solid v.$color-white;
+
+  // -----------------------------------
+  // INNER
+  // -----------------------------------
+
+  &__inner {
+    width: 100%;
+    padding: 40px 0;
+  }
+
+  // -----------------------------------
+  // SKILL ITEM
+  // -----------------------------------
+
+  &__item {
+    width: 100%;
+    height: 67px;
+
+    text-align: center;
+
+    &:not(:last-child) {
+      margin-bottom: 24px;
+    }
+  }
+
+  // -----------------------------------
+  // TITLE
+  // -----------------------------------
+
+  &__title {
+    margin: 0;
+
+    font-family: v.$font-primary;
+    font-size: 32px;
+    font-weight: v.$font-bold;
+    line-height: 40px;
+    letter-spacing: -1px;
+
+    color: v.$color-white;
+  }
+
+  // -----------------------------------
+  // EXPERIENCE
+  // -----------------------------------
+
+  &__experience {
+    margin: 1px 0 0;
+
+    font-family: v.$font-primary;
+    font-size: 16px;
+    font-weight: v.$font-medium;
+    line-height: 26px;
+
+    color: v.$color-light-gray;
+  }
+
+  // -----------------------------------
+  // 5 ELLIPSES
+  // -----------------------------------
+
+  &__elipses {
+    @include m.ellipses(189px);
+
+    right: -16px;
+    bottom: -62px;
+    z-index: 1;
+
+    // Same decoration as Hero,
+    // flipped horizontally
+    transform: scaleX(-1);
+  }
+
+  // =====================================
+  // SKILLS - TABLET
+  // =====================================
+
+  @include m.tablet {
+    width: 708px;
+    height: 451px;
+
+    // Hero ends at 600px
+    // Skills starts at 660px
+    margin: 60px auto 0;
+
+    border-top: 1px solid v.$color-white;
+    border-bottom: 0;
+
+    // -----------------------------------
+    // INNER
+    // -----------------------------------
+
+    &__inner {
+      display: grid;
+      grid-template-columns: 345px 345px;
+      grid-template-rows: repeat(3, 98px);
+      column-gap: 7px;
+      row-gap: 52px;
+
+      width: 697px;
+
+      // Top line = 660
+      // First row = 713
+      padding: 52px 0 0 2px;
+    }
+
+    // -----------------------------------
+    // SKILL ITEM
+    // -----------------------------------
+
+    &__item {
+      width: 345px;
+      height: 98px;
+
+      margin: 0;
+      text-align: left;
+
+      &:not(:last-child) {
+        margin-bottom: 0;
+      }
+    }
+
+    // -----------------------------------
+    // TITLE
+    // -----------------------------------
+
+    &__title {
+      margin: 0;
+
+      font-size: 48px;
+      line-height: 56px;
+      letter-spacing: -1.5px;
+
+      text-align: left;
+    }
+
+    // -----------------------------------
+    // EXPERIENCE
+    // -----------------------------------
+
+    &__experience {
+      margin: 1px 0 0;
+
+      font-size: 18px;
+      line-height: 28px;
+
+      text-align: left;
+    }
+
+    // -----------------------------------
+    // 5 ELLIPSES
+    // -----------------------------------
+
+    &__elipses {
+      @include m.ellipses(530px);
+
+      // Figma:
+      // global top = 1047px
+      // Skills top = 660px
+      // 1047 - 660 = 387px
+      top: 386px;
+      right: -362px;
+      bottom: auto;
+
+      z-index: 1;
+      transform: scaleX(-1);
+    }
+  }
+
+  // =====================================
+  // SKILLS - DESKTOP
+  // =====================================
+
+  @include m.desktop {
+    width: 1110px;
+    height: 327px;
+
+    // Hero bottom = 720px
+    // Skills top = 824px
+    margin: 104px auto 0;
+
+    border-top: 1px solid v.$color-white;
+    border-bottom: 0;
+
+    // -----------------------------------
+    // INNER
+    // -----------------------------------
+
+    &__inner {
+      display: grid;
+      grid-template-columns: repeat(3, 345px);
+      grid-template-rows: repeat(2, 98px);
+
+      column-gap: 37.5px;
+      row-gap: 58px;
+
+      width: 1110px;
+
+      // Global line y = 824
+      // First row global y = 897
+      // Border occupies 1px
+      padding: 72px 0 0;
+    }
+
+    // -----------------------------------
+    // SKILL ITEM
+    // -----------------------------------
+
+    &__item {
+      width: 345px;
+      height: 98px;
+
+      margin: 0;
+      text-align: left;
+
+      &:not(:last-child) {
+        margin-bottom: 0;
+      }
+    }
+
+    // -----------------------------------
+    // TITLE
+    // -----------------------------------
+
+    &__title {
+      margin: 0;
+
+      font-size: 48px;
+      line-height: 56px;
+      letter-spacing: -1.5px;
+
+      text-align: left;
+    }
+
+    // -----------------------------------
+    // EXPERIENCE
+    // -----------------------------------
+
+    &__experience {
+      margin: 1px 0 0;
+
+      font-size: 18px;
+      line-height: 28px;
+
+      text-align: left;
+    }
+
+    // -----------------------------------
+    // 5 ELLIPSES
+    // -----------------------------------
+
+    &__elipses {
+      @include m.ellipses(530px);
+
+      top: 252px;
+      left: 984px;
+      right: auto;
+      bottom: auto;
+
+      z-index: 1;
+      transform: scaleX(-1);
+    }
+  }
+}
