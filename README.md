@@ -34,7 +34,7 @@ The website was developed using a mobile-first approach and carefully adapted fo
 ## Project Structure
 
 ```text
-project-personal-portfolio/
+personal-portfolio-Adam-Keys/
 ├── public/
 │   ├── fonts/
 │   │   ├── SpaceGrotesk-Bold.ttf
@@ -97,11 +97,11 @@ The project was developed and tested across three main layouts:
 
 ## Live Demo
 
-[View the live project](https://neusgil.github.io/project-personal-portfolio/)
+[View the live project](https://neusgil.github.io/personal-portfolio-Adam-Keys/)
 
 ## Repository
 
-[View the repository on GitHub](https://github.com/Neusgil/project-personal-portfolio)
+[View the repository on GitHub](https://github.com/Neusgil/personal-portfolio-Adam-Keys)
 
 ## Author
 
